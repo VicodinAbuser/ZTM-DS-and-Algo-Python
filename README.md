@@ -15,6 +15,13 @@ Contains all the code samples, implementations, and exercises from the Zero to M
     
     - Sorting
       - [Bubble_Sort.py](https://github.com/VicodinAbuser/ZTM-DS-and-Algo-Python/blob/master/venv/Scripts/Algorithms/Sorting/Bubble_Sort.py)
+
+        Follow each sorting pass and compare the ordinary and early-exit versions on already sorted input.
+
+        Run it now, within your browser:
+
+        [![Run the bubble-sort example on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/VicodinAbuser/ZTM-DS-and-Algo-Python?entrypoint=venv/Scripts/Algorithms/Sorting/Bubble_Sort.py)
+
       - [Heap_Sort.py](https://github.com/VicodinAbuser/ZTM-DS-and-Algo-Python/blob/master/venv/Scripts/Algorithms/Sorting/Heap_Sort.py)
       - [Insertion_Sort.py](https://github.com/VicodinAbuser/ZTM-DS-and-Algo-Python/blob/master/venv/Scripts/Algorithms/Sorting/Insertion_Sort.py)
       - [Merge_Sort.py](https://github.com/VicodinAbuser/ZTM-DS-and-Algo-Python/blob/master/venv/Scripts/Algorithms/Sorting/Merge_Sort.py)
